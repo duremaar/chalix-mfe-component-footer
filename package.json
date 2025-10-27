@@ -1,11 +1,11 @@
 {
-  "name": "@alimento-team/chalix-frontend-component-footer",
+  "name": "@duremaar/chalix-frontend-component-footer",
   "version": "1.0.0",
   "description": "Footer component for use when building Chalix Open edX frontend applications",
   "main": "dist/index.js",
   "publishConfig": {
     "registry": "https://npm.pkg.github.com",
-    "@alimento-team:registry": "https://npm.pkg.github.com",
+    "@duremaar:registry": "https://npm.pkg.github.com",
     "access": "public"
   },
   "scripts": {
@@ -25,14 +25,14 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Alimento-Team/chalix-mfe-component-footer.git"
+    "url": "git+https://github.com/duremaar/chalix-mfe-component-footer.git"
   },
   "author": "Alimento Team",
   "license": "AGPL-3.0",
   "bugs": {
-    "url": "https://github.com/Alimento-Team/chalix-mfe-component-footer/issues"
+    "url": "https://github.com/duremaar/chalix-mfe-component-footer/issues"
   },
-  "homepage": "https://github.com/Alimento-Team/chalix-mfe-component-footer#readme",
+  "homepage": "https://github.com/duremaar/chalix-mfe-component-footer#readme",
   "devDependencies": {
     "@edx/brand": "npm:@openedx/brand-openedx@^1.2.2",
     "@edx/browserslist-config": "^1.1.1",
